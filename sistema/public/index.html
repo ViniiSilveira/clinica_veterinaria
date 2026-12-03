@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#174c78" />
+    <title>Clínica Veterinária | Gestão</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand"><span class="brand-mark">🐾</span><div><strong>CLÍNICA VETERINÁRIA</strong><small>Gestão e cuidado animal</small></div></div>
+      <span id="user" class="user-name"></span>
+    </header>
+    <main>
+      <section id="login" class="login-card">
+        <div class="login-icon">🐶</div>
+        <p class="eyebrow">BEM-VINDO(A)</p>
+        <h1>Acesso ao sistema</h1>
+        <p class="muted">Entre para gerenciar tutores, pets e agendamentos.</p>
+        <form id="loginForm">
+          <label>E-mail<input name="email" type="email" placeholder="seu@email.com" autocomplete="username" required /></label>
+          <label>Senha<input name="senha" type="password" placeholder="Sua senha" autocomplete="current-password" required /></label>
+          <button class="primary full">Entrar no sistema</button>
+        </form>
+        <p class="login-help">Primeiro acesso: admin@clinica.local · senha: Clinica@123</p>
+      </section>
+      <section id="app" hidden>
+        <div class="welcome-row"><div><p class="eyebrow">PAINEL DE CONTROLE</p><h1 id="title">Visão geral</h1></div><span class="paw-watermark">🐾</span></div>
+        <nav>
+          <button data-page="home" class="nav-button active">Início</button>
+          <button data-page="tutor" class="nav-button">Tutores</button>
+          <button data-page="pet" class="nav-button">Pets</button>
+          <button data-page="agendamento" class="nav-button">Agendamentos</button>
+          <button id="logout" class="logout-button">Sair</button>
+        </nav>
+        <div id="content"></div>
+      </section>
+      <p id="message" role="status" aria-live="polite"></p>
+    </main>
+    <footer>Clínica Veterinária · Sistema de Gestão</footer>
+    <script src="app.js"></script>
+  </body>
+</html>
